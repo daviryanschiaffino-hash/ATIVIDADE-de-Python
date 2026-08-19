@@ -54,8 +54,13 @@ def main():
     else:
         print("Não há pessoas do gênero Masculino no grupo.")
 
+
+
     print(f"Número de pessoas do gênero Feminino: {total_feminino}")
-
-
 if __name__ == "__main__":
     main()
+== RESULTADOS ==
+Maior altura do grupo: 3.44 m
+Menor altura do grupo: 1.12 m
+Média de altura dos homens: 1.54 m
+Número de pessoas do gênero Feminino: 3
